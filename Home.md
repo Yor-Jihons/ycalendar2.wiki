@@ -1,4 +1,4 @@
-Welcome to the ycalendar2 wiki!
+# ycalendar2
 
 This is a simple calendar which you can double-click.
 
